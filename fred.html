@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<head>
+<title>Vlorant Store </title>
+</head>
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#0f1923;
+    color:white;
+}
+
+header{
+    background:#ff4655;
+    padding:15px;
+    text-align: right;
+    display: flex;
+    justify-content: right;
+
+}
+
+header h1{
+    font-size:32px;
+}
+
+.container{
+    width:90%;
+    margin:auto;
+    padding:40px 0;
+}
+
+.products{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:#1b2733;
+    border-radius:15px;
+    overflow:hidden;
+    text-align:center;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+}
+
+.card h2{
+    margin:15px 0;
+    color:#ff4655;
+}
+
+.price{
+    font-size:22px;
+    margin-bottom:15px;
+}
+
+button{
+    background:#ff4655;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:8px;
+    cursor:pointer;
+    margin-bottom:20px;
+}
+
+button:hover{
+    background:#ff2d40;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:#111;
+    margin-top:40px;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+   
+    <img src="https://c4.wallpaperflare.com/wallpaper/861/311/782/valorant-%D0%B2%D0%B0%D0%BB%D0%BE%D1%80%D0%B0%D0%BD%D1%82-hd-wallpaper-preview.jpg" alt=""
+    width="100"> 
+    <h1>VALORANT VP STORE</h1>
+
+
+</header>
+
+<div class="container">
+
+    <div class="products">
+
+        <div class="card">
+            <img src="https://c4.wallpaperflare.com/wallpaper/745/6/536/valorant-jett-valorant-hd-wallpaper-preview.jpg" alt="">
+            <h2>475 VP</h2>
+            <p class="price">300 pound</p>
+            <a href="https://web.telegram.org/a/#6611947926" target="_blank"><button>Buy Now</button></a>
+        </div>
+
+        <div class="card">
+            <img src="https://c4.wallpaperflare.com/wallpaper/689/602/472/valorant-riot-games-video-games-digital-hd-wallpaper-preview.jpg" alt="">
+            <h2>1000 VP</h2>
+            <p class="price">500 pound </p>
+            <a href="https://web.telegram.org/a/#6611947926" target="_blank"><button>Buy Now</button></a>
+        </div>
+
+        <div class="card">
+            <img src="https://c4.wallpaperflare.com/wallpaper/581/193/105/valorant-neon-valorant-hd-wallpaper-preview.jpg" alt="">
+            <h2>2050 VP</h2>
+            <p class="price">800 pound </p>
+            <a href="https://web.telegram.org/a/#6611947926" target="_blank"><button>Buy Now</button></a>
+        </div>
+
+        <div class="card">
+            <img src="https://c4.wallpaperflare.com/wallpaper/347/380/22/valorant-jett-valorant-riot-games-hd-wallpaper-preview.jpg" alt="">
+            <h2>3650 VP</h2>
+            <p class="price">1000 pound</p>
+            <a href="https://web.telegram.org/a/#6611947926" target="_blank"><button>Buy Now</button></a>
+        </div>
+
+    </div>
+
+</div>
+
+<footer>
+    © 2025 Valorant VP Store
+</footer>
+
+</body>
+
+
